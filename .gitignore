@@ -1,0 +1,12 @@
+# Nunca publicar: configuracao real, senhas, chaves, estado e logs
+config.json
+config-copia-*.json
+segredos/
+logs/
+estado-*.json
+reinicios-chat.json
+*.json.tmp
+unifi-cred.xml
+conta-servico*.json
+copia-*/
+*.zip

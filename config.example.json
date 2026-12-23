@@ -1,0 +1,84 @@
+{
+  "unifi": {
+    "baseUrl": "https://IP-DA-CONTROLADORA:8443",
+    "site": "default",
+    "certSha256": "",
+    "credentialFile": "segredos\\unifi-cred.xml"
+  },
+  "google": {
+    "serviceAccountKeyFile": "segredos\\conta-servico.json",
+    "projectId": "ID-DO-PROJETO-GOOGLE",
+    "subscription": "monitor-wifi-sub",
+    "alertSpace": ""
+  },
+  "allowAlertSpaceMembers": true,
+  "allowedUsers": [],
+  "excludeAps": [],
+  "detection": {
+    "minStrongClients24": 5,
+    "strongSignalDbm": -67,
+    "consecutiveChecks": 2,
+    "reminderMinutes": 60,
+    "offHoursReminderMinutes": 120,
+    "offHoursIntervalMinutes": 60,
+    "clientRuleBusinessHoursOnly": true,
+    "dualBandMemoryDays": 30,
+    "silentRadio": {
+      "enabled": true,
+      "mode": "log",
+      "consecutiveChecks": 3,
+      "offHoursConsecutiveChecks": 2
+    },
+    "offline": {
+      "enabled": true,
+      "minutes": 10
+    },
+    "disconnects": {
+      "enabled": true,
+      "mode": "alert",
+      "threshold": 20,
+      "windowMinutes": 60
+    },
+    "saturation": {
+      "enabled": true,
+      "mode": "log",
+      "thresholdPercent": 80,
+      "consecutiveChecks": 3
+    },
+    "businessHours": {
+      "start": 7,
+      "end": 18,
+      "days": [1, 2, 3, 4, 5]
+    },
+    "holidays": [
+      "2026-12-25",
+      "2027-01-01",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-03-26",
+      "2027-04-21",
+      "2027-05-01",
+      "2027-05-27",
+      "2027-09-07",
+      "2027-10-12",
+      "2027-11-02",
+      "2027-11-15",
+      "2027-11-20",
+      "2027-12-25"
+    ]
+  },
+  "restart": {
+    "cooldownMinutes": 30,
+    "confirmTimeoutMinutes": 5
+  },
+  "summary": {
+    "enabled": true,
+    "dayOfWeek": 1,
+    "hour": 8
+  },
+  "watchdog": {
+    "enabled": true,
+    "checkerMaxMinutes": 15,
+    "listenerMaxMinutes": 10
+  }
+}
