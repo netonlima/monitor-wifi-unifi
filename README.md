@@ -59,7 +59,6 @@ flowchart LR
 
 | Quero | Vá para |
 | --- | --- |
-| Instalar com a ajuda de uma IA | [PROMPT-INSTALACAO-IA.md](PROMPT-INSTALACAO-IA.md) |
 | Instalar seguindo o passo a passo | [docs/01-instalacao.md](docs/01-instalacao.md) |
 | Ensinar a equipe a usar | [docs/02-guia-de-uso.md](docs/02-guia-de-uso.md) |
 | Cuidar do monitor no dia a dia | [docs/03-manutencao.md](docs/03-manutencao.md) |
